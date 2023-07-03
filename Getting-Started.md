@@ -129,6 +129,55 @@ public static void Main()
 }
 ```
 
-# Making your own components
+# Making Your Own Components
 
-[TODO]
+Components are crucial when wanting to add logic & interactivity to your apps or games. If you've ever used Unity, you'll once again feel right at home.
+
+Let's take a look at a function!
+
+```cs
+using SolidCode.Atlas.ECS;
+public class MyComponent : Component {
+    public void Start() {
+        // Start is called on the first tick. So either on App start or on the first tick of the entity being created
+    }
+
+    public void Tick() {
+        // Tick is called at a set frequency (100 times per second by default). Although performance might impact the actual rate
+        // (Similar to Unity's FixedUpdate)
+        // You can change the rate by calling TickManager.SetThreadFrequency("Main", [Frequency])
+    }
+
+    public void SimulationTick() {
+        // In some cases you might want to update some components at different rates.
+        // If this is the case, you can create your own "TickThreads", A tick thread has a name, "Simulation" in this case, and a tick frequency
+        // You can configure your TickThreads in the FrameworkConfiguration passed to StartCoreFeatures
+        // The default "Tick" thread is named "Main"
+    }
+
+    public void Update() {
+        // Update is called before rendering a frame
+    }
+
+    public void OnEnable() {
+        // Called when a component is enabled
+    }
+
+    public void OnDisable() {
+        // Called when a component is disabled
+    }
+
+    public void OnRemove() {
+        // Called when an entity or component is removed
+    }
+}
+
+```
+
+# Useful features
+
+Here is a list of some useful & basic features not covered in this tutorial
+
+* [Time Class](https://github.com/apeltsi/Atlas/wiki/Time)
+* [Audio Class](https://github.com/apeltsi/Atlas/wiki/Audio)
+* [Input Class](https://github.com/apeltsi/Atlas/wiki/Input)
