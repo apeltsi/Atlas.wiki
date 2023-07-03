@@ -145,7 +145,7 @@ public class MyComponent : Component {
     public void Tick() {
         // Tick is called at a set frequency (100 times per second by default). Although performance might impact the actual rate
         // (Similar to Unity's FixedUpdate)
-        // You can change the rate by calling TickManager.SetThreadFrequency("Main", [Frequency])
+        // You can change the rate by calling TickManager.SetThreadFrequency([Frequency])
     }
 
     public void SimulationTick() {
