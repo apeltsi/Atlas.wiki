@@ -48,4 +48,4 @@ Debug.Line(new Vector2(0,0), new Vector2(1,1), new Vector4(0,1,0,1), 20);
 
 Telescope is a browser-based debugging tool that automatically connects to any running debug instance of Atlas. It is still quite early in development but should give you some idea of how your app is performing.
 
-To use Telescope open a browser and open `localhost:8787` when your app is running.
+To use Telescope open a browser and open `localhost:8787` when your app is running (Note that Telescope is only active in Debug builds!)
