@@ -4,6 +4,8 @@ Atlas Tools exists to simplify many steps in your pipeline (hopefully!). Atlas T
 
 Atlas Tools can easily package your assets, just run `atlastools compile` to quickly compile all of your assets into their corresponding assetpacks. This command will also, on the fly, convert all files into their corresponding runtime formats without modifying the source files. 
 
+> [Check out the AssetPacks article for more info](https://github.com/apeltsi/Atlas/wiki/AssetPacks)
+
 ## File conversion table
 
 Atlas Tools will convert the following files by default
