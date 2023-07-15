@@ -88,7 +88,20 @@ $ atlastools
 
 ## Compiling Your First Asset
 
-AtlasTools will compile all assets inside the `data` subdirectory, and output the assets as a AssetPack file, into the `assets` subdirectory. So lets start by adding some assets. So inside your project create a `data` directory, then create a `assets` directory inside it. Next add any 32bit(RGBA) PNG picture into this folder. Now, inside the root of your project run `atlastools compile`.
+AtlasTools will compile all assets inside the `data` subdirectory, and output the assets as a AssetPack file, into the `assets` subdirectory. So lets start by adding some assets. So inside your project create a `data` directory, then create a `assets` directory inside it. Next add any 32bit(RGBA) PNG picture into this folder. 
+
+Next we'll have to tell AtlasTools what files to compile, and what our `AssetPack` will be named. For the purposes of this tutorial you can just copy the below text into a file named "main.assetpack.json" placed in your data folder.
+
+```json
+{
+  "version": "1.0",
+  "optimizeFor": "speed",
+  "include": ["**/*.*"],
+  "excludeExtensions": []
+}
+```
+
+Now, inside the root of your project run `atlastools compile`. You should see AtlasTools generate a new directory in your project named assets. This is where all of your compiled assets live. (You may ignore this directory in your version control)
 
 ## Project Configuration
 
