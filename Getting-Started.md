@@ -108,9 +108,6 @@ Now, inside the root of your project run `atlastools compile`. You should see At
 Now that we have our compiled assets, we'll also want to copy them to our output directory. You can either do this in your IDE by selecting the `assets` folder and marking it as `CopyToOutputDirectory`, OR by adding the following to your csproj file:
 ```xml
   <ItemGroup> 
-    <Content Include="data\**">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
     <Content Include="assets\**">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
