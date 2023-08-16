@@ -112,9 +112,7 @@ Now that we have our compiled assets, we'll also want to copy them to our output
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="data\shaders\" />
-  </ItemGroup>
+
 
 ```
 
