@@ -49,3 +49,10 @@ Debug.Line(new Vector2(0,0), new Vector2(1,1), new Vector4(0,1,0,1), 20);
 Telescope is a browser-based debugging tool that automatically connects to any running debug instance of Atlas. It is still quite early in development but should give you some idea of how your app is performing.
 
 To use Telescope open a browser and open `localhost:8787` when your app is running (Note that Telescope is only active in Debug builds!)
+
+# Breakpoints
+
+Atlas will by default try running the debugger and app in two different processes. This will likely lead to issues with some debuggers, such as breakpoints not working. You can resolve this by running Atlas with the `--disable-multi-process-debugging` argument, which will force Atlas to run the App and debugger in the same process.
+
+> **Warning**: While Atlas is fully capable of running with Multi-Process Debugging off, some logs may not be correctly saved to disk.
+
