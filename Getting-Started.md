@@ -13,7 +13,9 @@ To get started, we recommend downloading the SolidCode.Atlas NuGet package.
 
 ## Opening a Window
 
-To open a window we simply have to start Atlas. Let's do it in our Main() method.
+The first thing you should always do in an app using Atlas is to Call `Atlas.UseLogging()`. Not calling this method instantly when your app starts could lead to unexpected problems & longer startup times.
+
+Next, to open a window we simply have to start Atlas. Let's do it in our Main() method.
 
 Starting Atlas is separated into two methods: `Atlas.StartCoreFeatures([Window Name])` and `Atlas.Start()`. This allows you to call the `StartCoreFeatures()` method first, which gives you access to some of the Atlas APIs such as the `AssetManager`. 
 
@@ -23,6 +25,7 @@ After calling `StartCoreFeatures()`, we'll simply call `Start()`, which will act
 using SolidCode.Atlas;
 public static void Main()
 {
+    Atlas.UseLogging();
     Atlas.StartCoreFeatures("Hello World!");
     Atlas.Start();
 }
