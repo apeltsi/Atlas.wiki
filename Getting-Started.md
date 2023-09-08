@@ -144,7 +144,7 @@ public static void Main()
 
 Components are crucial when wanting to add logic & interactivity to your apps or games. If you've ever used Unity, you'll once again feel right at home.
 
-Let's take a look at a function!
+Let's take a look at a some methods!
 
 ```cs
 using SolidCode.Atlas.ECS;
