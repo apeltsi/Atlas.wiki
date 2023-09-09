@@ -95,6 +95,7 @@ AtlasTools will compile all assets inside the `assets` subdirectory, and output 
 
 Next we'll have to tell AtlasTools what files to compile, and what our `AssetPack` will be named. For the purposes of this tutorial you can just copy the below text into a file named "main.assetpack.json" placed in your `assets` folder.
 
+
 ```json
 {
   "version": "1.0",
@@ -103,6 +104,10 @@ Next we'll have to tell AtlasTools what files to compile, and what our `AssetPac
   "excludeExtensions": []
 }
 ```
+
+Your folder-structure should now look like this:
+
+![Folder Structure](https://github.com/apeltsi/Atlas/assets/49206921/3543a3cd-4a5a-4bfd-a3c5-561a779a7e37)
 
 Now, inside the root of your project run `atlastools compile`. You should see AtlasTools generate a new directory in your project named `assetpacks`. This is where all of your compiled assets live. (You may ignore this directory in your version control)
 
