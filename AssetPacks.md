@@ -2,11 +2,11 @@
 
 # Basic usage
 
-Assuming that you have a project, with a `data` directory containing some assets in a `asset` directory, or some shaders in the `shaders` directory, and a proper `AssetPack` configuration file, you can simply run `atlastools compile` to generate your AssetPacks.
+Assuming that you have a project, with a `assets` directory containing some assets in a `assets` subdirectory, or some shaders in the `shaders` directory, and a proper `AssetPack` configuration file, you can simply run `atlastools compile` to generate your AssetPacks.
 
 ## Configuration
 
-To create a `AssetPack` you'll have to first describe what assets to compile. `AssetPack` configuration files should be named as follows: "name.assetpack.json" (here "name" is the name of your `AssetPack`) and be somewhere inside your `data` directory. Below is an example of a configuration file that compiles everything inside the `data` directory.
+To create a `AssetPack` you'll have to first describe what assets to compile. `AssetPack` configuration files should be named as follows: "name.assetpack.json" (here "name" is the name of your `AssetPack`) and be somewhere inside your `assets` directory. Below is an example of a configuration file that compiles everything inside the `assets` directory.
 
 ```json
 {
