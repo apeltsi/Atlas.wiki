@@ -91,9 +91,9 @@ $ atlastools
 
 ## Compiling Your First Asset
 
-AtlasTools will compile all assets inside the `data` subdirectory, and output the assets as a AssetPack file, into the `assets` subdirectory. So lets start by adding some assets. So inside your project create a `data` directory, then create a `assets` directory inside it. Next add any 32bit(RGBA) PNG picture into this folder. 
+AtlasTools will compile all assets inside the `assets` subdirectory, and output the assets as a AssetPack file, into the `assetpacks` subdirectory. So lets start by adding some assets. So inside your project create a `assets` directory, then create another `assets` subdirectory inside it (`assets/assets`). Next add any 32bit(RGBA) PNG picture into this folder. 
 
-Next we'll have to tell AtlasTools what files to compile, and what our `AssetPack` will be named. For the purposes of this tutorial you can just copy the below text into a file named "main.assetpack.json" placed in your data folder.
+Next we'll have to tell AtlasTools what files to compile, and what our `AssetPack` will be named. For the purposes of this tutorial you can just copy the below text into a file named "main.assetpack.json" placed in your `assets` folder.
 
 ```json
 {
@@ -104,14 +104,14 @@ Next we'll have to tell AtlasTools what files to compile, and what our `AssetPac
 }
 ```
 
-Now, inside the root of your project run `atlastools compile`. You should see AtlasTools generate a new directory in your project named assets. This is where all of your compiled assets live. (You may ignore this directory in your version control)
+Now, inside the root of your project run `atlastools compile`. You should see AtlasTools generate a new directory in your project named `assetpacks`. This is where all of your compiled assets live. (You may ignore this directory in your version control)
 
 ## Project Configuration
 
-Now that we have our compiled assets, we'll also want to copy them to our output directory. You can either do this in your IDE by selecting the `assets` folder and marking it as `CopyToOutputDirectory`, OR by adding the following to your csproj file:
+Now that we have our compiled assets, we'll also want to copy them to our output directory. You can either do this in your IDE by selecting the `assetpacks` folder and marking it as `CopyToOutputDirectory`, OR by adding the following to your csproj file:
 ```xml
   <ItemGroup> 
-    <Content Include="assets\**">
+    <Content Include="assetpacks\**">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
