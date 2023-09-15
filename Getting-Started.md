@@ -82,7 +82,7 @@ So, obviously, we don't want to have a big Error sign as our texture. So let's l
 To install AtlasTools you'll first have to install toktx. [Download it here!](https://github.com/KhronosGroup/KTX-Software/releases)
 > NOTE: Make sure that toktx is in your path so that AtlasTools can find it!
 
-Next, you'll want to grab the latest release of the AtlasTools CLI. 
+Next, you'll want to grab the latest release of the AtlasTools CLI. [Download atlastools.exe here!](https://github.com/apeltsi/Atlas/releases)
 
 We recommend adding AtlasTools to your path as well so that you can simply call it by running:
 ```bash
