@@ -3,9 +3,18 @@
 Let's start by simply opening a window with Atlas! We can then build upon this codebase and explore different concepts in Atlas.
 > Also, if you have any trouble with Atlas or this Wiki, post an issue!
 
+## Already Familiar with Atlas?
+
+If you're already familiar with Atlas, or just prefer to get started quickly, you can install the [template package](https://www.nuget.org/packages/SolidCode.Atlas.Templates/) and run:
+```bash
+dotnet new atlas-empty
+```
+to generate a new empty Atlas project. 
+
+
 ## Create a .NET Project
 
-Atlas currently supports .NET 6 & 7 (though .NET 6 has been tested more thoroughly). You can get started by creating a C# console App. 
+Atlas currently supports .NET 6 & 7. You can get started by creating a C# console App. 
 
 ## Installing Atlas
 
